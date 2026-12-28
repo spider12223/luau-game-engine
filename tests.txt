@@ -1,0 +1,6 @@
+# name | seconds it may take | game options    (++ starts a second game next to it, @2 waits 2 seconds first, >> starts it after the first one has ended, $ runs a program)
+all | --size=1280x720
+code | 60 | $python tools/check.py
+range | 60 | --test=range
+walk | 60 | --test=walk
+friends | 60 | --test=host --port={port} --real=1 ++ @3 --test=guest --port={port} --real=1 --seed=777

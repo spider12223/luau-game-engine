@@ -1,0 +1,12 @@
+local Land, Player, Range, Friends, Hud = require("./Land"), require("./Player"), require("./Range"), require("./Friends"), require("./Hud")
+Land.build()
+Range.build()
+Player.place(Vector3.new(0, Land.height(0, 24) + 1, 24), 0)
+require("./Pilot").start()
+return function(dt)
+	Friends.update(dt)
+	Player.update(dt)
+	Range.update(dt)
+	Land.update(dt)
+	Hud.draw(dt)
+end

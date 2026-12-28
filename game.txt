@@ -1,0 +1,6 @@
+title=My Game
+id=MyGame
+exe=Game
+salt=change this to any sentence, then only your game can join your game
+font0=Oswald-Bold.ttf, Oswald, 700
+font1=SourceSansPro-Semibold.ttf, Source Sans Pro SemiBold, 600, 1.0625

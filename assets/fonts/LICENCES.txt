@@ -1,0 +1,4 @@
+Source Sans Pro - Copyright 2010, 2012, 2014 Adobe Systems Incorporated, with Reserved Font Name 'Source' - SIL Open Font License 1.1, https://scripts.sil.org/OFL
+Oswald - Copyright 2016 The Oswald Project Authors (https://github.com/googlefonts/OswaldFont) - SIL Open Font License 1.1, https://scripts.sil.org/OFL
+Special Elite - Copyright 2010 Brian J. Bonislawsky DBA Astigmatic - Apache License 2.0, https://www.apache.org/licenses/LICENSE-2.0
+Permanent Marker - Copyright 2010 Font Diner, Inc. - Apache License 2.0, https://www.apache.org/licenses/LICENSE-2.0

@@ -1,0 +1,8 @@
+obj/
+cache/
+logs/
+replays/
+__pycache__/
+*.pdb
+save.dat
+settings.dat
